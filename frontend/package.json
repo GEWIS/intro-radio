@@ -28,11 +28,11 @@
     "format:fix": "prettier --write ."
   },
   "dependencies": {
-    "@fontsource/gloria-hallelujah": "5.3.0",
-    "@fontsource/roboto": "5.3.0",
+    "@fontsource/gloria-hallelujah": "5.3.1",
+    "@fontsource/roboto": "5.3.1",
     "@mdi/font": "7.4.47",
     "dompurify": "^3.5.1",
-    "hls.js": "^1.7.4",
+    "hls.js": "^1.7.5",
     "marked": "^16.4.2",
     "vue": "^3.5.47",
     "vuetify": "^3.13.8"
