@@ -400,15 +400,15 @@
     "@eslint/core" "^1.2.1"
     levn "^0.4.1"
 
-"@fontsource/gloria-hallelujah@5.3.0":
-  version "5.3.0"
-  resolved "https://registry.yarnpkg.com/@fontsource/gloria-hallelujah/-/gloria-hallelujah-5.3.0.tgz#aa600c6e452fb5bc22d5f5663447e06dc33f07da"
-  integrity sha512-U4gt7qqWGn4bysvZZ9BBv8dlRzb11dFUMV8t7xQg26th2zPou/obRjR7MlxeTvVxYd1geWnvZAJprh/bQOG3dw==
+"@fontsource/gloria-hallelujah@5.3.1":
+  version "5.3.1"
+  resolved "https://registry.yarnpkg.com/@fontsource/gloria-hallelujah/-/gloria-hallelujah-5.3.1.tgz#d0f9bc9b0c2a07468d8e9ec447d4284d6001390e"
+  integrity sha512-gQdMxZzRq9IxIAXp4hZQHatsFc/JL9HML86aIvtbxtySxGQLbbhnnh8XeIZczaMRiaE7Zrwxu+SoYU6WIpyN0Q==
 
-"@fontsource/roboto@5.3.0":
-  version "5.3.0"
-  resolved "https://registry.yarnpkg.com/@fontsource/roboto/-/roboto-5.3.0.tgz#fd0dcdaa0c6ef3a1621253ea702db933ca1b573a"
-  integrity sha512-BapRJOWYP+LZ21zp+wBQjfpPYKRoxc4LspJ/RLuI+HSMBD5u/X4O+ESDrSvEqDSy0rAl7GwBJ+09mdc16cVQ1Q==
+"@fontsource/roboto@5.3.1":
+  version "5.3.1"
+  resolved "https://registry.yarnpkg.com/@fontsource/roboto/-/roboto-5.3.1.tgz#4a1e2f68b64ec95e829db4dbeac48b7d506a25e1"
+  integrity sha512-tkzW42hwQnrcWdr3yjZldgTslD3z9l8z93BE478r/hAWTDKoq4fZR6tgAaGVheYH8j+M/ffa8R8iaDPsau2fyw==
 
 "@gewis/eslint-config-typescript@^2.4.0":
   version "2.4.0"
@@ -3032,10 +3032,10 @@ he@^1.2.0:
   resolved "https://registry.yarnpkg.com/he/-/he-1.2.0.tgz#84ae65fa7eafb165fddb61566ae14baf05664f0f"
   integrity sha512-F/1DnUGPopORZi0ni+CvrCgHQ5FyEAHRLSApuYWMmrbSwoN2Mn/7k+Gl38gJnR7yyDZk6WLXwiGod1JOWNDKGw==
 
-hls.js@^1.7.4:
-  version "1.7.4"
-  resolved "https://registry.yarnpkg.com/hls.js/-/hls.js-1.7.4.tgz#1857f0cf1b849da5d7ea86b42bce8a321bf912de"
-  integrity sha512-3GlxGdPvT2YHvQYOt+yOzT/DEior/qJVNIylHA77kgeoBTdQQqi70GwefNEUmHQeNGyjC8U62+bruqW/Tpm+tg==
+hls.js@^1.7.5:
+  version "1.7.5"
+  resolved "https://registry.yarnpkg.com/hls.js/-/hls.js-1.7.5.tgz#43ac4c1ee623f1641b59fb9adc43423ea5e11038"
+  integrity sha512-QeE7+eC4fQ5LoeUbfg86tf6M5Nr9LMPMtRCRN42SsKM7AAKGjNULFFlWfKlNZDtBbFBmwQ8VM/pKIcx7TvNE5g==
 
 hookable@^5.5.3:
   version "5.5.3"
